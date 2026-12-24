@@ -37,11 +37,6 @@
 "isAdult": true
 },
 {
-"name": "1080资源库",
-"url": "https://api.1080zyku.com/inc/api_mac10.php/",
-"isAdult": false
-},
-{
 "name": "黄色仓库",
 "url": "https://hsckzy.vip/api.php/provide/vod",
 "detail": "https://hsckzy.vip",
